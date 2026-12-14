@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEHQON UZ — O‘zbekiston dehqon bozori">
+  <title>DEHQON UZ — Onlayn dehqon bozori</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="DEHQON UZ bosh sahifa"><span class="brand-mark">D</span><span>DEHQON <b>UZ</b><small>Tabiatdan dasturxoningizga</small></span></a>
+  <nav><a href="#products">Mahsulotlar</a><a href="#categories">Kategoriyalar</a><a href="#delivery">Yetkazib berish</a><a href="#about">Biz haqimizda</a></nav>
+  <div class="header-actions"><button class="ghost" id="loginBtn">Kirish</button><button class="cart-btn" id="cartBtn">Savatcha <span id="cartCount">0</span></button></div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">O‘ZBEKISTON BO‘YLAB DEHQON BOZORI</span>
+      <h1>Yangi hosil.<br><em>To‘g‘ridan-to‘g‘ri</em> dehqondan.</h1>
+      <p>Fermerlar va xaridorlarni bir joyda birlashtiramiz. Mahsulotni toping, narxlarni solishtiring va sotuvchi bilan bog‘laning.</p>
+      <div class="hero-buttons"><a class="primary-btn" href="#products">Mahsulotlarni ko‘rish <span>→</span></a><a class="text-link" href="#seller">Sotuvchi bo‘lish</a></div>
+      <div class="hero-stats"><div><b>12</b><span>Viloyat</span></div><div><b>100+</b><span>Mahsulot turi</span></div><div><b>To‘g‘ridan-to‘g‘ri</b><span>Dehqondan xarid</span></div></div>
+    </div>
+    <div class="hero-art"><div class="sun"></div><div class="hero-note"><span>🌿</span><div><b>Yangi hosil</b><small>Mahalliy fermerlardan</small></div></div><div class="floating-tag">Tabiiy • Mahalliy • Ishonchli</div></div>
+  </section>
+
+  <section class="search-panel">
+    <div class="search-title"><span class="search-icon">⌕</span><div><b>Kerakli mahsulotni toping</b><small>Viloyat, narx va savdo turi bo‘yicha saralang</small></div></div>
+    <div class="filters">
+      <input id="searchInput" placeholder="Mahsulot nomi (masalan, pomidor)">
+      <select id="regionFilter"><option value="">Barcha viloyatlar</option></select>
+      <select id="typeFilter"><option value="">Ulgurji va chakana</option><option value="Ulgurji">Ulgurji</option><option value="Chakana">Chakana</option></select>
+      <button class="primary-btn" id="searchBtn">Qidirish</button>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-heading"><div><span class="eyebrow">BO‘LIMLAR</span><h2>Kategoriyalar</h2></div><p>O‘zingizga kerakli mahsulot turini tanlang.</p></div>
+    <div class="category-grid">
+      <button class="category active" data-category=""><span>🥬</span><b>Barchasi</b></button>
+      <button class="category" data-category="Sabzavot"><span>🥕</span><b>Sabzavotlar</b></button>
+      <button class="category" data-category="Meva"><span>🍎</span><b>Mevalar</b></button>
+      <button class="category" data-category="Don"><span>🌾</span><b>Don mahsulotlari</b></button>
+      <button class="category" data-category="Chorva"><span>🥛</span><b>Chorvachilik</b></button>
+      <button class="category" data-category="Tabiiy"><span>🍯</span><b>Tabiiy mahsulotlar</b></button>
+    </div>
+  </section>
+
+  <section class="section products-section" id="products">
+    <div class="section-heading"><div><span class="eyebrow">BOZORDAGI TAKLIFLAR</span><h2>Yangi mahsulotlar</h2></div><span class="result-count" id="resultCount"></span></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="delivery-band" id="delivery"><div class="delivery-icon">🚚</div><div><span class="eyebrow">QULAY YETKAZIB BERISH</span><h2>Hosilingiz eshigingizgacha</h2><p>Buyurtma berishda manzilingizni qoldiring. Yetkazib berish shartlari va narxini sotuvchi bilan kelishasiz.</p></div><a class="light-btn" href="#products">Mahsulot tanlash →</a></section>
+
+  <section class="seller-section" id="seller"><div><span class="eyebrow">FERMERLAR UCHUN</span><h2>Hosilingizni butun O‘zbekistonga soting</h2><p>Mahsulotingizni joylang, narx va miqdorni belgilang, xaridorlar bilan bevosita bog‘laning.</p></div><button class="primary-btn" id="sellerBtn">Sotuvchi bo‘lish</button></section>
+</main>
+
+<footer id="about"><a class="brand footer-brand" href="#"><span class="brand-mark">D</span><span>DEHQON <b>UZ</b><small>Tabiatdan dasturxoningizga</small></span></a><p>Mahalliy dehqonlar va xaridorlar uchun onlayn bozor.</p><span>© 2026 DEHQON UZ</span></footer>
+
+<div class="modal hidden" id="modal"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>
